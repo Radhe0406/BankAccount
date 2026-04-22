@@ -1,0 +1,142 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+    color: #1f2937;
+}
+
+/* CENTER CONTAINER */
+.container {
+    width: 380px;
+    margin: 80px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* HEADINGS */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #111827;
+}
+
+/* INPUTS */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #2563eb;
+    outline: none;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+
+/* LINKS */
+a {
+    text-decoration: none;
+    display: block;
+    margin-top: 10px;
+    text-align: center;
+    color: #2563eb;
+    font-size: 14px;
+}
+
+/* TEXT */
+p {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+/* DASHBOARD INFO */
+.info {
+    margin: 15px 0;
+    padding: 10px;
+    background: #f9fafb;
+    border-radius: 8px;
+}
+
+/* ERROR */
+.error {
+    color: red;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* SUCCESS */
+.success {
+    color: green;
+    text-align: center;
+}
+/* BUTTON VARIANTS */
+button.secondary {
+    background-color: #6b7280;
+}
+button.secondary:hover {
+    background-color: #4b5563;
+}
+
+/* SUCCESS / ERROR BOX */
+.success, .error {
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.success {
+    background-color: #e6f4ea;
+    color: #166534;
+}
+
+.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+/* INFO CARD */
+.info {
+    padding: 15px;
+    border-radius: 10px;
+    background: #f9fafb;
+    margin-bottom: 15px;
+}
+
+/* SMALL TEXT */
+small {
+    display: block;
+    margin-top: 5px;
+    color: #6b7280;
+    font-size: 12px;
+}
